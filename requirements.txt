@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+aiohttp
+pandas
+dnspython
+python-multipart
